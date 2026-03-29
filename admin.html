@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Control</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: linear-gradient(135deg, #000428, #004e92);
+            color: white;
+            text-align: center;
+        }
+
+        h1 {
+            margin-top: 40px;
+        }
+
+        .panel {
+            margin: 60px auto;
+            padding: 40px;
+            width: 350px;
+            border-radius: 20px;
+
+            background: rgba(255,255,255,0.05);
+            backdrop-filter: blur(10px);
+        }
+
+        button {
+            width: 220px;
+            padding: 12px;
+            margin: 10px;
+            border-radius: 10px;
+            border: none;
+            background: linear-gradient(135deg, #00c6ff, #0072ff);
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>👮 Admin Dashboard</h1>
+
+<div class="panel">
+    <button>Open All Doors</button>
+    <button>View Logs</button>
+    <button>System Settings</button>
+    <button onclick="window.location.href='/'">Logout</button>
+</div>
+
+</body>
+</html>
